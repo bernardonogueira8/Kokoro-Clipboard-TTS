@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.4 — 2026-12-09
+
+### Added
+
+- Add Brazilian Portuguese (`pt-BR`) voice support and offline Kokoro pipeline loading for Portuguese speech synthesis.
+- Add English and Portuguese (`pt-BR`) interface internationalization (i18n) across the floating widget, Settings, Tutorial, Splash screen, and system tray language menu.
+- Add automatic selected-text capture on Windows when triggered via the global shortcut, simulating `Ctrl+C` while preserving macOS behavior unchanged.
+
 ## 0.8.3 — 2026-07-30
 
 ### Changed
