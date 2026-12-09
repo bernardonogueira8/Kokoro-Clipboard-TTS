@@ -94,9 +94,9 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQyMjM2Mjg4ODBFMkQ2OEIKUldTTDF1S0FpR0lqUWtTUzE5T0prOTkxK1hVS2kwUzB5aXVodzJCaWxPeDYwR21za2xOekc2Z3UK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEI1RUY3NTBEN0I5NkE0NzgKUldSNHBKWjdEWFh2dFNGRWJHWW5nd24zVmwxRWgvOFZBY2YwQ0YyQUhhaHFyS05Rb0tTaVZhcEkK",
       "endpoints": [
-        "https://github.com/seanbud/Kokoro-Clipboard-TTS/releases/latest/download/latest.json"
+        "https://github.com/bernardonogueira8/Kokoro-Clipboard-TTS/releases/latest/download/latest.json"
       ]
     }
   }
